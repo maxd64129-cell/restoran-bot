@@ -1,2 +1,2 @@
-vkbottle==4.11.0
+vkbottle==4.5.2
 aiohttp==3.9.5
